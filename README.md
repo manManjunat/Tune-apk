@@ -1,4 +1,4 @@
-# Tune MP3 1.2
+# Tune MP3 1.3
 
 ## Get the signed APK on Windows
 
@@ -6,9 +6,9 @@
 
 On Linux or macOS, run `cat installer/Tune.part* > Tune.apk` from the project root.
 
-SHA-256 for version 1.2 is `24da1c975e70924ff34c1692e7969b0b1d197d2cff88e4a68c6df11892b5f29d`.
+SHA-256 for version 1.3 is `2348e4b6ccedc6c7535785306728e1392cfe53440993039bc3129f88f063a805`.
 
-Install Tune.apk on a 64-bit ARM phone running Android 10 or later. Paste a single public YouTube video link and tap Download MP3. Keep the app open while it works. The progress bar tracks the download and animates during conversion and saving. Tap the gear before downloading to choose a folder. Android remembers your selection across launches. Choose Use Music/Tune to restore the default. Some system folders cannot be selected. Allow space for the source audio, conversion and final copy. A 320 kbps MP3 uses about 2.4 MB per minute.
+Install Tune.apk on a 64-bit ARM phone running Android 10 or later. When available, the video thumbnail is embedded as JPEG front cover art inside the MP3. No separate image is saved to the music folder. Paste a single public YouTube video link and tap Download MP3. Keep the app open while it works. The progress bar tracks the download and animates during conversion and saving. Tap the gear before downloading to choose a folder. Android remembers your selection across launches. Choose Use Music/Tune to restore the default. Some system folders cannot be selected. Allow space for the source audio, conversion and final copy. A 320 kbps MP3 uses about 2.4 MB per minute.
 
 Use only where both the platform and rights holder permit downloading. The app contacts YouTube directly. It has no account login, backend, ads or analytics. It requests internet access and writes its own files through MediaStore or the Android folder picker. Private videos, live streams, age gates and sign-in challenges are unsupported. YouTube changes can require an updated extractor. Encoding at 320 kbps cannot increase the original fidelity.
 

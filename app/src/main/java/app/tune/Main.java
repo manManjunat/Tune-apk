@@ -221,6 +221,8 @@ public final class Main extends Activity {
             job.addOption("-x");
             job.addOption("--audio-format","mp3");
             job.addOption("--audio-quality","320K");
+            job.addOption("--embed-thumbnail");
+            job.addOption("--convert-thumbnails","jpg");
             job.addOption("-o",new File(temp,"%(title).60B [%(id)s].%(ext)s").getPath());
             stage("Downloading…");
             engine.execute(job,"track",(progress,eta,line) -> {
